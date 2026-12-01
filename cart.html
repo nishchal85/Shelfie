@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shelfie - Cart</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/data.js"></script>
+</head>
+<body>
+
+  <header>
+    <img src="images/logo.png" alt="Shelfie logo">
+    <button class="menu-btn" id="menuBtn" aria-label="Menu">&#9776;</button>
+    <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="books.html">Books</a>
+        <a href="categories.html">Categories</a>
+        <a href="cart.html" class="active">Cart <span class="badge">0</span></a>
+        <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Your cart</h1>
+    <table>
+      <thead>
+        <tr><th>Book</th><th>Qty</th><th>Price</th><th></th></tr>
+      </thead>
+      <tbody id="cartBody"></tbody>
+    </table>
+    <p class="summary" id="cartTotal"></p>
+    <p>This is a demonstration cart. No payment is taken.</p>
+  </main>
+
+  <footer>
+    &copy; 2026 <span>Shelfie</span> - your shelf, your vibe.
+    Book covers courtesy of <a href="https://openlibrary.org" style="color:#C6F432">Open Library</a>.
+  </footer>
+
+  <script src="js/cart.js"></script>
+</body>
+</html>

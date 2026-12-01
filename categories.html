@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shelfie - Categories</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/data.js"></script>
+</head>
+<body>
+
+  <header>
+    <img src="images/logo.png" alt="Shelfie logo">
+    <button class="menu-btn" id="menuBtn" aria-label="Menu">&#9776;</button>
+    <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="books.html">Books</a>
+        <a href="categories.html" class="active">Categories</a>
+        <a href="cart.html">Cart <span class="badge">0</span></a>
+        <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Categories</h1>
+    <section class="cat-grid">
+      <div class="cat-card">
+        <h3>Self-help</h3>
+        <p>Atomic Habits, Ikigai</p>
+        <a class="btn" href="books.html?cat=Self-help">Explore</a>
+      </div>
+      <div class="cat-card">
+        <h3>Fiction</h3>
+        <p>The Alchemist</p>
+        <a class="btn" href="books.html?cat=Fiction">Explore</a>
+      </div>
+      <div class="cat-card">
+        <h3>Biography</h3>
+        <p>Wings of Fire</p>
+        <a class="btn" href="books.html?cat=Biography">Explore</a>
+      </div>
+      <div class="cat-card">
+        <h3>Finance</h3>
+        <p>Rich Dad Poor Dad, The Psychology of Money</p>
+        <a class="btn" href="books.html?cat=Finance">Explore</a>
+      </div>
+      <div class="cat-card">
+        <h3>Technology</h3>
+        <p>Deep Work, Clean Code</p>
+        <a class="btn" href="books.html?cat=Technology">Explore</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 <span>Shelfie</span> - your shelf, your vibe.
+    Book covers courtesy of <a href="https://openlibrary.org" style="color:#C6F432">Open Library</a>.
+  </footer>
+
+  <script src="js/cart.js"></script>
+</body>
+</html>

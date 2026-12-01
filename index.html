@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shelfie - Home</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/data.js"></script>
+</head>
+<body>
+
+  <header>
+    <img src="images/logo.png" alt="Shelfie logo">
+    <button class="menu-btn" id="menuBtn" aria-label="Menu">&#9776;</button>
+    <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="active">Home</a>
+        <a href="books.html">Books</a>
+        <a href="categories.html">Categories</a>
+        <a href="cart.html">Cart <span class="badge">0</span></a>
+        <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Find your next favourite read</h1>
+      <p>Shelfie - your shelf, your vibe. Browse, pick and cart books you will actually finish.</p>
+      <a class="btn" href="books.html">Browse all books</a>
+    </section>
+
+    <h2>Trending now</h2>
+    <section class="book-grid" id="bookGrid" data-limit="4"></section>
+
+    <h2>Shop by mood</h2>
+    <section class="cat-grid">
+      <div class="cat-card"><h3>Self-help</h3><p>Habits, focus and mindset.</p></div>
+      <div class="cat-card"><h3>Fiction</h3><p>Stories that stay with you.</p></div>
+      <div class="cat-card"><h3>Technology</h3><p>Code, craft and deep work.</p></div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 <span>Shelfie</span> - your shelf, your vibe.
+    Book covers courtesy of <a href="https://openlibrary.org" style="color:#C6F432">Open Library</a>.
+  </footer>
+
+  <script src="js/cart.js"></script>
+</body>
+</html>

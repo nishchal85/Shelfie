@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shelfie - Book Details</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/data.js"></script>
+</head>
+<body>
+
+  <header>
+    <img src="images/logo.png" alt="Shelfie logo">
+    <button class="menu-btn" id="menuBtn" aria-label="Menu">&#9776;</button>
+    <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="books.html">Books</a>
+        <a href="categories.html">Categories</a>
+        <a href="cart.html">Cart <span class="badge">0</span></a>
+        <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="detail" id="detail"></section>
+  </main>
+
+  <footer>
+    &copy; 2026 <span>Shelfie</span> - your shelf, your vibe.
+    Book covers courtesy of <a href="https://openlibrary.org" style="color:#C6F432">Open Library</a>.
+  </footer>
+
+  <script src="js/cart.js"></script>
+  <script>
+    // read ?id=... from the address bar and show that book
+    const id = new URLSearchParams(location.search).get('id') || 'atomic';
+    const b = BOOKS.find(x => x.id === id) || BOOKS[0];
+    document.getElementById('detail').innerHTML = `
+      ${coverTag(b)}
+      <div>
+        <span class="tag">${b.cat}</span>
+        <h1>${b.title}</h1>
+        <p>by ${b.author}</p>
+        <p>${b.about}</p>
+        <p class="price">Rs. ${b.price}</p>
+        <button class="btn" onclick="addToCart('${b.id}')">Add to cart</button>
+        <a class="btn" href="cart.html">Go to cart</a>
+      </div>`;
+  </script>
+</body>
+</html>
