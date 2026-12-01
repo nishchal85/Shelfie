@@ -1,0 +1,21 @@
+/* Shelfie - responsive breakpoints */
+@media (max-width: 992px) {
+  .book-grid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 768px) {
+  .book-grid { grid-template-columns: repeat(2, 1fr); }
+  .cat-grid { grid-template-columns: repeat(2, 1fr); }
+  .menu-btn { display: block; }
+  .nav-links { display: none; }
+  .nav-links.open {
+    display: flex; flex-direction: column; position: absolute;
+    top: 64px; left: 0; right: 0; background: var(--ink); padding: 16px 28px;
+  }
+  .detail { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+  .book-grid, .cat-grid { grid-template-columns: 1fr; }
+  .hero h1 { font-size: 1.6rem; }
+  .hero { padding: 28px 20px; }
+  img { max-width: 100%; height: auto; }
+}
